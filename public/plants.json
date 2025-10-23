@@ -1,0 +1,98 @@
+[
+  {
+    "plantId": 1,
+    "plantName": "Jade Plant",
+    "category": "Succulent",
+    "price": 22,
+    "rating": 5,
+    "availableStock": 15,
+    "careLevel": "Easy",
+    "description": "A beautiful succulent that brings good luck and purifies indoor air.",
+    "image": "https://i.ibb.co.com/TnNhqyt/Jade-Plant.jpg",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 2,
+    "plantName": "Pothos Plants",
+    "category": "Air Purifier",
+    "price": 15,
+    "rating": 5,
+    "availableStock": 25,
+    "careLevel": "Easy",
+    "description": "Fast-growing vine that removes toxins and thrives in various light conditions.",
+    "image": "https://i.ibb.co.com/9mWZkSgg/Pothos.jpg",
+    "providerName": "Green Haven"
+  },
+  {
+    "plantId": 3,
+    "plantName": "Rubber Plant",
+    "category": "Indoor Tree",
+    "price": 35,
+    "rating": 4,
+    "availableStock": 8,
+    "careLevel": "Moderate",
+    "description": "Striking foliage plant that adds tropical elegance to any space.",
+    "image": "https://i.ibb.co.com/gbYM106L/Rubber-Plant.jpg",
+    "providerName": "Plant Paradise"
+  },
+  {
+    "plantId": 4,
+    "plantName": "Snake Plant",
+    "category": "Air Purifier",
+    "price": 18,
+    "rating": 5,
+    "availableStock": 20,
+    "careLevel": "Easy",
+    "description": "A hardy plant that purifies indoor air and thrives in low light.",
+    "image": "https://i.ibb.co.com/M5tG7b3d/Snake-Plant.jpg",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 5,
+    "plantName": "Zebra Plant",
+    "category": "Ornamental",
+    "price": 28,
+    "rating": 4,
+    "availableStock": 12,
+    "careLevel": "Moderate",
+    "description": "Striking striped foliage that adds dramatic contrast to your plant collection.",
+    "image": "https://i.ibb.co.com/JWSq8xgD/Zebra.jpg",
+    "providerName": "Exotic Greens"
+  },
+  {
+    "plantId": 6,
+    "plantName": "Peace Lily",
+    "category": "Flowering",
+    "price": 24,
+    "rating": 5,
+    "availableStock": 18,
+    "careLevel": "Easy",
+    "description": "Elegant white blooms and excellent air-purifying qualities for any home.",
+    "image": "https://i.ibb.co.com/bkqW50P/Peace-Lily.jpg",
+    "providerName": "Bloom Masters"
+  },
+  {
+    "plantId": 7,
+    "plantName": "String of Pearls",
+    "category": "Trailing",
+    "price": 20,
+    "rating": 4,
+    "availableStock": 14,
+    "careLevel": "Moderate",
+    "description": "Unique trailing succulent with bead-like leaves perfect for hanging baskets.",
+    "image": "https://i.ibb.co.com/kV8yPwpZ/String-of-Pearls.jpg",
+    "providerName": "Succulent World"
+  },
+  {
+    "plantId": 8,
+    "plantName": "African Violet",
+    "category": "Flowering",
+    "price": 16,
+    "rating": 4,
+    "availableStock": 22,
+    "careLevel": "Moderate",
+    "description": "Charming compact plant with vibrant purple flowers that bloom year-round.",
+    "image": "https://i.ibb.co.com/F4YdJBk4/African-Violet.jpg",
+    "providerName": "Colorful Blooms"
+  }
+]

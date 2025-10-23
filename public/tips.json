@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "heading": "Water Wisely, Grow Happily",
+    "tips": "Water when top soil feels dry. Use room temperature water and ensure proper drainage to prevent root rot. Most plants prefer consistent moisture but not soggy soil.",
+    "imgUrl": "https://i.ibb.co.com/s9KRscdK/watering.jpg"
+  },
+  {
+    "id": 2,
+    "heading": "Sunlight - Nature's Energy Source",
+    "tips": "Place plants according to their light needs - bright indirect for most, direct for succulents. Rotate regularly for even growth. Watch for leaf burn from too much direct sun.",
+    "imgUrl": "https://i.ibb.co.com/kgdCsnX2/sunlight.jpg"
+  },
+  {
+    "id": 3,
+    "heading": "Feed for Lush Growth",
+    "tips": "Fertilize during growing season (spring-summer). Use balanced liquid fertilizer diluted to half strength. Avoid fertilizing dormant plants in winter for best results.",
+    "imgUrl": "https://i.ibb.co.com/cKcqcFKs/fertilizing.jpg"
+  }
+]

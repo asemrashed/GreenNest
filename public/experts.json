@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Maher Rahman",
+    "imageUrl": "https://img.freepik.com/premium-vector/professional-male-doctor-vector-illustration_644704-104.jpg",
+    "specialization": "Tropical & Low-Light Indoor Plants"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Yusuf Al-Karim",
+    "imageUrl": "https://img.freepik.com/premium-vector/world-health-day-illustration-april-7th-items-cards-template-doctor-man_190024-2843.jpg",
+    "specialization": "Succulent & Desert Plant Care"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Tawsif Hasan",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBirymCa0eZVQAAhhCC5Iu0dt_SO0BHvGDVw&s",
+    "specialization": "Air-Purifying & Medicinal Indoor Plants"
+  }
+]

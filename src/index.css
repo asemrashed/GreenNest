@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Righteous&family=Ubuntu:wght@300;400;500;700&display=swap");
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+}
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: #092604;
+  --color-primary-content: #ffffff;
+  --color-secondary: #c3dbc3;
+  --color-secondary-content: #092604;
+  --color-base-200: #c3dbc3;
+  --color-base-300: #678a60;
+  --color-base-content: #092604;
+  --color-neutral-content: #706f6f;
+}
+body {
+  font-family: "Ubuntu", sans-serif;
+  color: #092604;
+}
+h1,h2,h3,h4,h5,h6 {
+  font-family: "Righteous", cursive;
+}
